@@ -1,2 +1,6 @@
 # Glow-District
-Este desarrollo consiste en la creación de una tienda online de maquillaje llamada Glow District, donde se ofrecen productos de belleza para resaltar tu personalidad
+## Nombre: Melisa Calderón
+
+Este desarrollo web contiene el html, css, js, y las imágenes que corresponden a la tienda online de Glow District 
+
+los códigos son desarrollados por el autor, en caso de utilizarse se debe realizar un fork y citar al autor.
