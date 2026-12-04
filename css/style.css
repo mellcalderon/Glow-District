@@ -1,0 +1,168 @@
+
+/* ==================================================== */
+/*                    HOJA DE ESTILOS                   */
+/* ==================================================== */
+
+
+/* ===================Nombre: Melisa Calderon===========*/
+
+/*reset del estilo y html*/
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/* colores del estilo para mi desarrollo*/
+:root{
+    --blush-pink: #FCE8EB;
+    --soft-rose: #F5D5DC;
+    --dusty-pink: #E8B9C4;
+    --soft-nude: #E9DCD4;
+    --ivory-cream: #FFF9F7;
+    --classic-black: #000000;
+
+    --color-background: var(--blush-pink);
+    --color-text: var(--classic-black);
+    --page-gutter: 5%;
+}
+
+/* configuracion de body y barra de navegacion*/
+body {
+  min-width: 320px;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family:"Redaction 10", serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* Los enlaces heredan el color y no muestran subrayado por defecto. */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+button {
+  font: inherit;
+}
+
+
+/*ENCABEZADO*/
+
+.site-header {
+  width: 100%;
+  min-height: 84px;
+  padding: 0 var(--page-gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 20;
+  background: var(--color-background);
+}
+
+
+/* Logo tipográfico editable desde el HTML. */
+.site-logo {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+
+.site-logo span {
+  font-weight: 400;
+}
+
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(22px, 3vw, 48px);
+}
+
+
+.main-nav__link {
+  color: var(--classic-black);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 250ms ease;
+}
+
+
+.main-nav__link:hover,
+.main-nav__link:focus-visible {
+  color: var(--dusty-pink);
+}
+
+
+/* Botón hamburguesa: se muestra solo en móvil. */
+.menu-toggle {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--dusty-pink);
+  border-radius: 50%;
+  background: transparent;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+
+.menu-toggle__line {
+  width: 16px;
+  height: 1px;
+  background: var(--classic-black);
+  transition: transform 200ms ease;
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:first-child {
+  transform: translateY(3px) rotate(45deg);
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:last-child {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+
+.mobile-nav {
+  position: absolute;
+  top: 84px;
+  right: var(--page-gutter);
+  z-index: 30;
+  min-width: 180px;
+  padding: 18px;
+  background: var(--ivory-cream);
+  border: 1px solid var(--soft-nude);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+.mobile-nav[hidden] {
+  display: none;
+}
+
+
+.mobile-nav a {
+  color: var(--classic-black);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
