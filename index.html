@@ -1,97 +1,157 @@
+
 <!--=====================================================-->
 <!--==================Melisa Calderón====================-->
-<!--==================Entrgable 4 y 6====================-->
+<!--==================Entregable 4 y 6===================-->
 <!--=====================================================-->
 
 <!DOCTYPE html>
 <html lang="es">
 
-
 <head>
-<!--meta datos-->
-<meta charset="UTF-8">
-  <meta name="description" content="Este desarrollo contiene una tienda en linea con un caro de compras de maquillaje">
+  <!-- Meta datos -->
+  <meta charset="UTF-8">
+  <meta name="description" content="Este desarrollo contiene una tienda en línea con un carrito de compras de maquillaje.">
   <meta name="author" content="Melisa Calderon">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!--titulo de la pagina, como aparece en el navegador-->
-<title> Tieda de maquillaje| Glow District</title>
+  <!-- Título de la página -->
+  <title>Tienda de maquillaje | Glow District</title>
 
- <!--enlaces para tipografia-->
- <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noticia+Text:ital,wght@0,400;0,700;1,400;1,700&family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- Enlaces para las apis y tipografía -->
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,0..900&family=Noticia+Text:ital,wght@0,400;0,700;1,400;1,700&family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-
-  <!--Enlace a la hoja de estilo / css-->
-<link rel="stylesheet" href="css/style.css">
-
-
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  
+  <!-- Enlace a la hoja de estilo CSS -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
-
 <!--=====================INICIO DEL BODY===================-->
+
 <body>
 
-<!-- Encabezado / navegación principal -->
-  <header class="site-header" id="inicio-glowdisctrict">
-    <a class="site-logo" href="#glowdisctrict" aria-label="Ir al inicio">GLOW<span>DISTRICT</span></a>
+  <!-- Encabezado / navegación principal -->
+  <header class="site-header" id="inicio">
 
+    <a class="site-logo" href="#inicio" aria-label="Ir al inicio">GLOW<span>DISTRICT</span></a>
 
     <nav class="main-nav" aria-label="Navegación principal">
-      <a class="main-nav__link" href="#glowdisctrict">Inicio</a>
-      <a class="main-nav__link" href="#productos">Galería</a>
-      <a class="main-nav__link" href="#contact">Contacto</a>
+      <a class="main-nav__link" href="#inicio">Inicio</a>
+      <a class="main-nav__link" href="#productos">Productos</a>
+      <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
-
 
     <!-- Botón del menú para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+
   </header>
 
-
-  <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
+  <!-- Menú desplegable móvil -->
   <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
     <a href="#inicio">Inicio</a>
-    <a href="#galeria">Galería</a>
+    <a href="#productos">Productos</a>
     <a href="#contacto">Contacto</a>
   </nav>
 
+  <!-- SECCIÓN PRINCIPAL -->
 
+  <!-- Hero: carrusel de imágenes -->
+  <main id="inicio-hero">
 
+    <!-- Inicio de la sección de carrusel -->
+    <section id="lanzamientos" class="carousel-section container">
 
+      <h2>THE GLOSS EDIT</h2>
 
+      <div class="carousel" id="carousel">
+
+        <div class="carousel-track" id="carouselTrack">
+
+          <div class="carousel-slide">
+            <img src="img/200.jpeg" alt="Colección de skincare Glow District">
+            <p class="carousel-caption">SKINCARE — TU PIEL, TU RITUAL</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="img/199.jpeg" alt="Colección de maquillaje Glow District">
+            <p class="carousel-caption">MAKEUP — TU PROPIO COLOR</p>
+          </div>
+
+          <div class="carousel-slide">
+            <img src="img/300.jpeg" alt="Colección de perfumes Glow District">
+            <p class="carousel-caption">ACCESORIOS — COMPLEMENTA TU ESTILO, DESTACA TU PERSONALIDAD</p>
+          </div>
+
+        </div>
+
+        <!-- Botones del carrusel -->
+        <button class="carousel-btn prev" id="carouselPrev" type="button" aria-label="Anterior">&#10094;</button>
+
+        <button class="carousel-btn next" id="carouselNext" type="button" aria-label="Siguiente">&#10095;</button>
+
+        <!-- Indicadores del carrusel -->
+        <div class="carousel-dots" id="carouselDots"></div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!--==============SECCIÓN DEL FOOTER==============-->
+
+  <footer class="site-footer" id="contacto">
+
+    <div class="container footer-grid">
+
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="img/l.png" alt="Logo de Glow District" width="50" height="50">
+      </div>
+
+      <!-- Enlaces -->
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>GLOW DISTRICT</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="https://maps.app.goo.gl/gdmJYodWx4BTKgaLA" target="_blank" rel="noopener noreferrer">Ubicación</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Redes sociales -->
+    <div class="footer-social">
+      <div class="container social-icons">
+        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/melisa_calderonn?fqnt=aWNtOWp1djBjMHM1&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <div class="container">&copy; <span id="anio"></span> Glow District</div>
+    </div>
+
+  </footer>
+
+<!--enlace externo pdel js p[ara iconos-->
+<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
+
+  <!-- Archivo JavaScript -->
+  <script src="js/script.js"></script>
+
+  <script>
+    document.getElementById("anio").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
