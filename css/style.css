@@ -1,61 +1,62 @@
 
-/* ==================================================== */
-/*                    HOJA DE ESTILOS                   */
+
 /* ==================================================== */
 
+/*                  HOJA DE ESTILOS                     */
+
+/* ==================================================== */
 
 /* ===================Nombre: Melisa Calderon===========*/
 
-/*reset del estilo y html*/
-*{
+/* reset del estilo y html */
+
+* {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
-
 
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
 }
 
-/* colores del estilo para mi desarrollo*/
-:root{
-    --blush-pink: #FCE8EB;
-    --soft-rose: #F5D5DC;
-    --dusty-pink: #E8B9C4;
-    --soft-nude: #E9DCD4;
-    --ivory-cream: #FFF9F7;
-    --classic-black: #000000;
+/* colores del estilo para mi desarrollo */
 
-    --color-background: var(--blush-pink);
-    --color-text: var(--classic-black);
-    --page-gutter: 5%;
+:root {
+  --blush-pink: #FCE8EB;
+  --soft-rose: #F5D5DC;
+  --dusty-pink: #E8B9C4;
+  --soft-nude: #E9DCD4;
+  --ivory-cream: #FFF9F7;
+  --classic-black: #000000;
+  --color-background: var(--blush-pink);
+  --color-text: var(--classic-black);
+  --page-gutter: 5%;
 }
 
-/* configuracion de body y barra de navegacion*/
+/* configuracion de body y barra de navegacion */
+
 body {
   min-width: 320px;
   background: var(--color-background);
   color: var(--color-text);
-  font-family:"Redaction 10", serif;
+  font-family: "Redaction 10", serif;
   -webkit-font-smoothing: antialiased;
 }
 
-
 /* Los enlaces heredan el color y no muestran subrayado por defecto. */
+
 a {
   color: inherit;
   text-decoration: none;
 }
 
-
 button {
   font: inherit;
 }
 
-
-/*ENCABEZADO*/
+/* ENCABEZADO */
 
 .site-header {
   width: 100%;
@@ -69,26 +70,23 @@ button {
   background: var(--color-background);
 }
 
-
 /* Logo tipográfico editable desde el HTML. */
+
 .site-logo {
   font-size: 22px;
   font-weight: 800;
   letter-spacing: 3px;
 }
 
-
 .site-logo span {
   font-weight: 400;
 }
-
 
 .main-nav {
   display: flex;
   align-items: center;
   gap: clamp(22px, 3vw, 48px);
 }
-
 
 .main-nav__link {
   color: var(--classic-black);
@@ -99,14 +97,72 @@ button {
   transition: color 250ms ease;
 }
 
-
 .main-nav__link:hover,
 .main-nav__link:focus-visible {
   color: var(--dusty-pink);
 }
 
+/* carro de compras y favoritos */
+
+/* Carrito de compras */
+
+.cart-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--dusty-pink);
+  background: var(--soft-rose);
+  color: var(--classic-black);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease;
+}
+
+.cart-trigger:hover {
+  transform: translateY(-1px);
+  background: var(--dusty-pink);
+}
+
+.cart-trigger__count {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--classic-black);
+  color: var(--ivory-cream);
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Lista de favoritos */
+
+.favoritos {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--dusty-pink);
+  background: var(--ivory-cream);
+  color: var(--classic-black);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 200ms ease;
+}
+
+.favoritos:hover {
+  transform: translateY(-1px);
+  background: var(--soft-rose);
+}
 
 /* Botón hamburguesa: se muestra solo en móvil. */
+
 .menu-toggle {
   width: 42px;
   height: 42px;
@@ -121,7 +177,6 @@ button {
   cursor: pointer;
 }
 
-
 .menu-toggle__line {
   width: 16px;
   height: 1px;
@@ -129,16 +184,13 @@ button {
   transition: transform 200ms ease;
 }
 
-
 .menu-toggle.is-open .menu-toggle__line:first-child {
   transform: translateY(3px) rotate(45deg);
 }
 
-
 .menu-toggle.is-open .menu-toggle__line:last-child {
   transform: translateY(-3px) rotate(-45deg);
 }
-
 
 .mobile-nav {
   position: absolute;
@@ -154,11 +206,9 @@ button {
   gap: 18px;
 }
 
-
 .mobile-nav[hidden] {
   display: none;
 }
-
 
 .mobile-nav a {
   color: var(--classic-black);
@@ -166,7 +216,6 @@ button {
   letter-spacing: 1.5px;
   text-transform: uppercase;
 }
-
 
 /* Seccion del carrusel para las imagenes */
 
@@ -228,7 +277,6 @@ button {
   /* Barra rosa con transparencia */
 
   background: rgba(232, 185, 196, 0.80);
-
   color: var(--classic-black);
   font-weight: 800;
   text-align: center;
@@ -262,15 +310,16 @@ button {
 .carousel-btn.next {
   right: 12px;
 }
- 
+
+/* FOOTER */
+
 .XXX {
-  background: var(--text-light);
-  color: var(--text-dark);
+  background: var(--blush-pink);
+  color: var(--classic-black);
   padding: 2rem 0 1rem;
   margin-top: 4rem;
   font-family: "Indie Flower", 'cursive';
 }
-
 
 .footer-grid {
   display: flex;
@@ -279,15 +328,13 @@ button {
   align-items: flex-start;
   padding: 3rem 0 2rem;
   gap: 2rem;
-  border-bottom: 1px solid rgba(122, 79, 217, 0.1);
+  border-bottom: 1px solid rgba(232, 185, 196, 0.2);
 }
-
 
 .footer-logo img {
   max-width: 180px;
-  filter: drop-shadow(0 0 3px rgba(122, 79, 217, 0.1));
+  filter: drop-shadow(0 0 3px rgba(232, 185, 196, 0.1));
 }
-
 
 .footer-links {
   display: flex;
@@ -295,16 +342,14 @@ button {
   gap: 3rem;
 }
 
-
 .footer-col h4 {
   font-size: 0.85rem;
   letter-spacing: 1px;
   font-weight: 700;
-  color: var(--violet);
+  color: var(--classic-black);
   margin-bottom: 0.7rem;
   text-transform: uppercase;
 }
-
 
 .footer-col ul {
   list-style: none;
@@ -312,28 +357,23 @@ button {
   margin: 0;
 }
 
-
 .footer-col li {
   margin-bottom: 0.3rem;
 }
 
-
 .footer-col a {
-  color: var(--text-dark);
+  color: var(--classic-black);
   text-decoration: none;
   transition: color 0.2s;
 }
 
-
 .footer-col a:hover {
-  color: var(--orange-light);
+  color: var(--dusty-pink);
 }
-
 
 .footer-social {
   padding: 1.5rem 0;
 }
-
 
 .social-icons {
   display: flex;
@@ -341,10 +381,9 @@ button {
   gap: 1.2rem;
 }
 
-
 .social-icons a {
-  color: var(--violet);
-  border: 1.5px solid var(--violet);
+  color: var(--dusty-pink);
+  border: 1.5px solid var(--dusty-pink);
   width: 36px;
   height: 36px;
   border-radius: 8px;
@@ -354,55 +393,56 @@ button {
   transition: all 0.25s ease;
 }
 
-
 .social-icons a:hover {
-  border-color: var(--orange);
-  color: var(--orange);
-  background: rgba(255, 107, 60, 0.1);
+  border-color: var(--dusty-pink);
+  color: var(--classic-black);
+  background: rgba(232, 185, 196, 0.1);
   transform: scale(1.05);
 }
 
-
 .footer-bottom {
-  border-top: 1px solid rgba(122, 79, 217, 0.1);
+  border-top: 1px solid rgba(232, 185, 196, 0.2);
   text-align: center;
   padding: 1rem 0;
   font-size: 0.85rem;
-  color: var(--muted);
+  color: var(--classic-black);
 }
-
 
 /* Responsive */
+
 @media (max-width: 768px) {
   .footer-grid {
-    flex-direction:column;
-    text-align:center;
-    align-items:center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
   }
 }
 
+.footer-links {
+  align-items: center;
+  gap: 1.5rem;
+}
 
+.footer-col h4 {
+  margin-bottom: 0.3rem;
+}
 
+/* productos glow district */
 
-  .footer-links {
-    align-items:center;
-    gap:1.5rem;
-  }
-  
-  .footer-col h4 {
-    margin-bottom:0.3rem;
- 
-  }
+section {
+  padding: 4rem 0;
+}
 
-  
+.section-products {
+  text-align: center;
+  max-width: 600px;
+  margin-bottom: 2rem;
+}
 
-
-
-  /* productos glow district*/
-  section { padding: 4rem 0; }
-.section-products{ text-align: center; max-width: 600px; margin-bottom: 2rem; }
-.section-products h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-top: .3rem; }
-
+.section-products h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-top: .3rem;
+}
 
 .category-bar {
   display: flex;

@@ -1,4 +1,5 @@
 
+
 <!--=====================================================-->
 <!--==================Melisa Calderón====================-->
 <!--==================Entregable 4 y 6===================-->
@@ -21,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,0..900&family=Noticia+Text:ital,wght@0,400;0,700;1,400;1,700&family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  
+
   <!-- Enlace a la hoja de estilo CSS -->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -40,6 +41,25 @@
       <a class="main-nav__link" href="#productos">Productos</a>
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
+
+    <!-- boton para el carrito de compras -->
+
+    <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+
+      <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+      <span class="cart-trigger__label">Carrito</span>
+      <span class="cart-trigger__count" id="cart-count">0</span>
+
+    </button>
+
+    <!-- boton para lista vde deseos -->
+
+    <button class="favoritos" id="favoritos" type="button" aria-label="Lista de favoritos">
+
+      <i class="fa-solid fa-heart" aria-hidden="true"></i>
+      <span class="cart-trigger__label">Carrito</span>
+
+    </button>
 
     <!-- Botón del menú para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
@@ -100,71 +120,42 @@
     </section>
 
 
-<!-- SECCION DE LOS PRODUCTOS -->
+    <!-- SECCION DE LOS PRODUCTOS -->
 
-<section id="Productos" class="GlowDistrict">
+    <section id="productos" class="GlowDistrict">
 
+      <div class="container">
+        <div class="section-products">
+          <h2>Descubre tu próximo favorito</h2>
+          <p>Explora nuestra selección de maquillaje, skincare y accesorios diseñados para resaltar tu belleza.</p>
+        </div>
+      </div>
 
-<div class="container">
-    <div class="section-products">
-        <h2>Descubre tu próximo favorito</h2>
-        <p>Explora nuestra selección de maquillaje, skincare y accesorios diseñados para resaltar tu belleza.</p>
-    </div>
-</div>
+      <!-- CONTAINER DE LOS PRODUCTOS -->
+      <div class="category-bar" role="tablist" aria-label="Categorías de productos">
 
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-border-all" aria-hidden="true"></i> Todos
+        </button>
 
+        <button class="category-pill" type="button" data-category="maquillaje" role="tab" aria-selected="false">
+          <i class="fa-solid fa-palette" aria-hidden="true"></i> Maquillaje
+        </button>
 
-<!-- CONTAINER DE LOS PRODUCTOS -->
-<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill" type="button" data-category="skincare" role="tab" aria-selected="false">
+          <i class="fa-solid fa-spa" aria-hidden="true"></i> Skincare
+        </button>
 
-    <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-        <i class="fa-solid fa-border-all" aria-hidden="true"></i> Todos
-    </button>
+        <button class="category-pill" type="button" data-category="accesorios" role="tab" aria-selected="false">
+          <i class="fa-solid fa-gem" aria-hidden="true"></i> Accesorios
+        </button>
 
-    <button class="category-pill" type="button" data-category="maquillaje" role="tab" aria-selected="false">
-        <i class="fa-solid fa-palette" aria-hidden="true"></i> Maquillaje
-    </button>
+      </div>
 
-    <button class="category-pill" type="button" data-category="skincare" role="tab" aria-selected="false">
-        <i class="fa-solid fa-spa" aria-hidden="true"></i> Skincare
-    </button>
-
-    <button class="category-pill" type="button" data-category="accesorios" role="tab" aria-selected="false">
-        <i class="fa-solid fa-gem" aria-hidden="true"></i> Accesorios
-    </button>
-
-</div>
-
+    </section>
 
 
-
-
-
-
-
-
-
-
-</section> 
-
-
-
-
-
-
-
-
-
-
-<!-- CARRITO DE LOS PRODUCTOS -->
-
-
-
-
-
-
-
-
+    <!-- CARRITO DE LOS PRODUCTOS -->
 
 
   </main>
@@ -199,7 +190,6 @@
         <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
         <a href="https://www.instagram.com/melisa_calderonn?fqnt=aWNtOWp1djBjMHM1&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
         <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-        
       </div>
     </div>
 
@@ -210,8 +200,8 @@
 
   </footer>
 
-<!--enlace externo pdel js p[ara iconos-->
-<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
+  <!--enlace externo pdel js p[ara iconos-->
+  <script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
 
   <!-- Archivo JavaScript -->
   <script src="js/script.js"></script>
